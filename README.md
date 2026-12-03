@@ -163,10 +163,6 @@ The repository also documents a machine-learning service using TensorFlow/PyTorc
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Vero1410&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vero1410&layout=compact&theme=tokyonight&hide_border=true" />
-
 <br/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=Vero1410&theme=tokyonight&hide_border=true" />
