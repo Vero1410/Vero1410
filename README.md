@@ -12,11 +12,12 @@
 
 <br/>
 
-<a href="https://github.com/Vero1410">
-  <img src="https://img.shields.io/badge/GitHub-Vero1410-181717?style=for-the-badge&logo=github" />
-</a>
-<img src="https://img.shields.io/badge/Focus-Software%20Development-2563EB?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Interest-UI%2FUX%20Design-8B5CF6?style=for-the-badge" />
+<p align="center">
+  <samp>SOFTWARE DEVELOPMENT&nbsp; · &nbsp;WEB TECHNOLOGIES&nbsp; · &nbsp;UI/UX DESIGN</samp>
+</p>
+<p align="center">
+  <a href="https://github.com/Vero1410">GitHub Profile ↗</a>
+</p>
 
 </div>
 
