@@ -161,11 +161,14 @@ The repository also documents a machine-learning service using TensorFlow/PyTorc
 
 <div align="center">
 
-<a href="https://github.com/Vero1410">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+  <h3>Let's Connect</h3>
+  <p>I'm always open to connecting, sharing ideas, and exploring opportunities.</p>
 
-<br/><br/>
+  <a href="https://https://www.linkedin.com/in/veronika-s-5284992b8?utm_source=share_via&utm_content=profile&utm_medium=member_android/">LinkedIn</a>
+  &nbsp; • &nbsp;
+  <a href="s.veronika1410@gmail.com">Email</a>
+
+</div>
 
 **Interested in technology, software development, and creative problem-solving.**
 
