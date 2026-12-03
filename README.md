@@ -168,8 +168,6 @@ The repository also documents a machine-learning service using TensorFlow/PyTorc
   &nbsp; • &nbsp;
   <a href="s.veronika1410@gmail.com">Email</a>
 
-</div>
-
 **Interested in technology, software development, and creative problem-solving.**
 
 *Building with purpose. Learning with curiosity. Improving with every project.*
