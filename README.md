@@ -146,32 +146,6 @@ The repository also documents a machine-learning service using TensorFlow/PyTorc
 
 ---
 
-### 06. QFlow — Intelligent Queue Management
-
-**A queue and service management platform focused on reducing waiting uncertainty and improving service operations.**
-
-**Technology Stack**
-
-`HTML` `CSS` `JavaScript` `PostgreSQL` `Prisma`
-
-*Development in progress; backend integration and queue-processing workflows are being developed.*
-
-[View Repository →](https://github.com/Vero1410/QFlow)
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Vero1410&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
 ## 🎯 Current Goals
 
 - Strengthen problem-solving and data structures fundamentals.
@@ -188,6 +162,7 @@ The repository also documents a machine-learning service using TensorFlow/PyTorc
 <div align="center">
 
 <a href="https://github.com/Vero1410">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
