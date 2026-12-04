@@ -35,7 +35,6 @@ I enjoy taking ideas from concept to implementation, experimenting with differen
 - 💻 Aspiring Software Engineer.
 - 🌐 Interested in Full-Stack and Web Development.
 - 🐍 Exploring Python and backend development.
-- ⚛️ Working with React and JavaScript.
 - 🎨 Interested in UI/UX and frontend engineering.
 - 🧠 Exploring NLP, knowledge graphs and intelligent systems.
 - 🛠️ Building practical projects and strengthening engineering fundamentals.
@@ -120,19 +119,7 @@ A selection of projects exploring software engineering, intelligent systems, web
 
 ---
 
-### 04. ElectroWizard — Power Outage Impact Prediction
-
-**An AI-powered system designed to analyze power outage severity and potential cascading impacts.**
-
-**Technology Stack**
-
-`Python` `Flask` `Flask-CORS` `Pandas` `NetworkX` `HTML` `CSS` `JavaScript`
-
-[View Repository →](https://github.com/Vero1410/ElectroWizard)
-
----
-
-### 05. AI Career Compass — Personalized Career Guidance
+### 04. AI Career Compass — Personalized Career Guidance
 
 **A full-stack career guidance platform designed to help students identify suitable career paths and learning opportunities.**
 
